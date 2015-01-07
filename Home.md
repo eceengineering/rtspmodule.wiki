@@ -1,5 +1,5 @@
 # BBWATCH APPLICATION
-The Baby Watch (aka BBWatch) application is basically to watch what your baby is doing at home!
+The Baby CAM (aka BBWatch) application is basically to watch what your baby is doing at home!
 
 ![BBWatch](http://s7.postimg.org/erbvzvr1n/BBWatch_Adv_Small.png)
 
